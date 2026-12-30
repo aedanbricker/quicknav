@@ -23,17 +23,26 @@ use the help command and specify which command you would like help for.
   # add a new shortcut
   $ quicknav add <call> <location>
 
+  # add a new shortcut interactively
+  $ quicknav add -i
+
   # add a new shortcut call
   $ quicknav add-call <shortcut> <call>
 
   # remove a shortcut
   $ quicknav remove <shortcut>
 
+  # remove a shortcut interactively
+  $ quicknav remove -i
+
   # remove a shortcut call
   $ quicknav remove <call>
 
   # edit a shortcut
   $ quicknav edit <shortcut> [location]
+
+  # edit a shortcut interactively
+  $ quicknav edit -i
 
   # configure settings
   $ quicknav config [param] [value]
